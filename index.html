@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portefolio - Développeur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .skill {
+        margin-bottom: 15px;
+        text-align: left;
+    }
+
+    .skill span {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 5px;
+        color: #333;
+    }
+
+    .bar-container {
+        background-color: #eee;
+        border-radius: 20px;
+        overflow: hidden;
+        height: 15px;
+    }
+
+    .bar {
+        height: 100%;
+        background-color: #00c9a7;
+        width: 0;
+        transition: width 1s ease-in-out;
+    }
+</style>
+
+<body>
+    <header>
+        <div class="logo">MOMDJO NGUEMANI<span> WESLINE STELLA</span></div>
+
+        <div class="burger" id="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#hero" class="active">Accueil</a></li>
+                <li><a href="#À_propos">À_propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#Compétences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section id="Accueil" class="hero">
+        <div class="hero-text">
+            <h1>Je suis MOMDJO STELLA <span>, Développeur en devenir passionnée par le web et le design !</span></h1>
+            <a href="#projets" class="btn">Voir mes projets</a>
+        </div>
+
+    </section>
+
+    <section id="À_propos" class="about">
+        <h2>A propos</h2>
+        <div class="abou-container">
+            <div class="photo">
+                <img src="P1.jpg" alt="">
+                <p>je m'appelle <strong>MOMDJO</strong>, passionnée par la création de sites web modernes et
+                    intéractifs. Je suis étudiante en <strong>développement web </strong>, et je cherche à améliorer mes
+                    compétences en <span>Javascript, HTML et CSS</span>. J'adore transformer mes idées en projets
+                    concrets ! </p>
+                <div class="cv">
+                    <a href="cv.docx" class="btn">Télécharger mon CV</a>
+                </div>
+            </div>
+    </section>
+
+
+    <section id="projets" class="projects">
+        <h2>Mes projets</h2>
+        <div class="projects-container">
+            <div class="card">
+                <p>création d'un site web responsive pour un restaurant gastronomique.
+                    <br><br>
+                    <br>#html, #css, #js</br>
+                </p>
+                <a href="#" class="btn">Voir</a>
+            </div>
+
+            <div class="card">
+                <p>Un projet e-commerce avec panier dynamique en Javascript.
+                    <br><br>
+                    <br>#html, #css, #js</br>
+                </p>
+                <a href="#" class="btn">Voir</a>
+            </div>
+
+            <div class="card">
+                <p>Un site vitrine responsive en HTML, CCS et Javascript.
+                    <br>
+                    <br><br>
+                    <br>#html,
+                    #css, #js</br>
+                </p>
+                <a href="#" class="btn">Voir</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="Compétences" class="skills">
+        <h2>Mes Compétences</h2>
+        <div class="compétences-container">
+            <div class="card">
+                <h3>Soft Skills</h3>
+                
+
+                <div class="soft">
+                    <span>Gestion de projet</span>
+                    <div class="bar-container">
+                        <div class="bar" style="width: 60%"></div>
+                    </div>
+                </div>
+
+                <div class="soft">
+                    <span>Résolution de problème</span>
+                    <div class="bar-container">
+                        <div class="bar" style="width: 50%"></div>
+                    </div>
+                </div>
+                
+                <div class="soft">
+                    <span>Adaptabilité</span>
+                    <div class="bar-container">
+                        <div class="bar" style="width: 40%"></div>
+                    </div>
+                </div>
+                    
+             </div>
+            <div class="card">
+
+                <h3>Hard Skills</h3>
+
+                <div class="skill">
+                    <span>HTML</span>
+                    <div class="bar-container">
+                        <div class="bar" style="width: 70%"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>CSS</span>
+                    <div class="bar-container">
+                        <div class="bar" style="width: 40%"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <div class="bar-container">
+                        <div class="bar" style="width: 30%"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>PHP</span>
+                    <div class="bar-container">
+                        <div class="bar" style="width: 30%">
+                    </div>
+                </div>
+
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Vous avez un projet en tete ?</h2>
+        <p>N'hésitez pas à me contacter</p>
+        <form>
+            <input type="text" placeholder="Votre nom" required>
+            <input type="text" placeholder="Votre prénom" required>
+            <input type="email" placeholder="Votre email" required>
+            <textarea placeholder="Votre message" required></textarea>
+
+            <a href="https://wa.me/237682750613" target="_blank">
+                <button type="button" class="btn">Envoyer</button>
+            </a>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>Designed by Stella@ HTML, CSS, JS</p>
+        <p>Copyright - Tous les droits sont réservés</p>
+    </footer>
+    <script>
+        const burger = document.getElementById('burger');
+        const navList = document.getElementById('nav-list');
+
+        burger.addEventListener('click', () => {
+            navList.classList.toggle('active');
+        });
+    </script>
+
+</body>
+
+</html>
